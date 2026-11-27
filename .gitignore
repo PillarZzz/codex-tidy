@@ -1,0 +1,7 @@
+# Build and local test artifacts
+/dist/
+/obj/
+/.vs/
+*.user
+*.tmp
+Thumbs.db
